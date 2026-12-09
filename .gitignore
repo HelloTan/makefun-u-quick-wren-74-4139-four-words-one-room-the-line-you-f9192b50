@@ -1,0 +1,7 @@
+kit/
+kit.tar.gz
+transcripts.tar.gz
+__pycache__/
+*.pyc
+/output/
+.DS_Store
